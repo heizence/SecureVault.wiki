@@ -8,21 +8,21 @@
 
 # 목차
 
-[1. 아키텍처 설계](https://github.com/heizence/Secure-vault/wiki/_new#1-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
+[1. 아키텍처 설계](https://github.com/heizence/Secure-vault/wiki/#1-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-%EC%84%A4%EA%B3%84)
 
-- [1.1. 마스터 키 아키텍처](https://github.com/heizence/Secure-vault/wiki/_new#11-%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%82%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-master-key-architecture)
+- [1.1. 마스터 키 아키텍처](https://github.com/heizence/Secure-vault/wiki/#11-%EB%A7%88%EC%8A%A4%ED%84%B0-%ED%82%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-master-key-architecture)
 
-- [1.2. 프론트엔드 컴포넌트 아키텍처](https://github.com/heizence/Secure-vault/wiki/_new#12-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
+- [1.2. 프론트엔드 컴포넌트 아키텍처](https://github.com/heizence/Secure-vault/wiki/#12-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98)
 
-[2. 보안 설계 원칙](https://github.com/heizence/Secure-vault/wiki/_new#2-%EB%B3%B4%EC%95%88-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99)
+[2. 보안 설계 원칙](https://github.com/heizence/Secure-vault/wiki/#2-%EB%B3%B4%EC%95%88-%EC%84%A4%EA%B3%84-%EC%9B%90%EC%B9%99)
 
-- [2.1. 핵심 암호화 알고리즘 선정](https://github.com/heizence/Secure-vault/wiki/_new#21-%ED%95%B5%EC%8B%AC-%EC%95%94%ED%98%B8%ED%99%94-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%84%A0%EC%A0%95)
+- [2.1. 핵심 암호화 알고리즘 선정](https://github.com/heizence/Secure-vault/wiki/#21-%ED%95%B5%EC%8B%AC-%EC%95%94%ED%98%B8%ED%99%94-%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98-%EC%84%A0%EC%A0%95)
 
-- [2.2. 데이터 보안 모델](https://github.com/heizence/Secure-vault/wiki/_new#22-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B4%EC%95%88-%EB%AA%A8%EB%8D%B8)
+- [2.2. 데이터 보안 모델](https://github.com/heizence/Secure-vault/wiki/#22-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%B3%B4%EC%95%88-%EB%AA%A8%EB%8D%B8)
 
-- [2.3. 보안 기능 설계](https://github.com/heizence/Secure-vault/wiki/_new#23-%EB%B3%B4%EC%95%88-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
+- [2.3. 보안 기능 설계](https://github.com/heizence/Secure-vault/wiki/#23-%EB%B3%B4%EC%95%88-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EA%B3%84)
 
-[3. 참고자료](https://github.com/heizence/Secure-vault/wiki/_new#4-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
+[3. 참고자료](https://github.com/heizence/Secure-vault/wiki/#4-%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
 
 # 1. 아키텍처 설계
 ## 1.1. 마스터 키 아키텍처 (Master Key Architecture)
