@@ -1,4 +1,4 @@
-### 📖 Secure Vault WIKI
+### 📖 Secure Vault Wiki
 
 - **[소개 (Home)](Home)**
 - **[아키텍처 설계](아키텍처-설계)**
