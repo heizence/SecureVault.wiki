@@ -1,6 +1,6 @@
 ### 📖 Secure Vault Wiki
 
-- **[소개 (Home)](https://github.com/heizence/SecureVault/wiki/%EC%86%8C%EA%B0%9C:-Secure-Vault-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%AC%B8%EC%84%9C)**
+- **[Home](https://github.com/heizence/SecureVault/wiki/)**
 - **[아키텍처 설계](아키텍처-설계)**
   - [마스터 키 아키텍처](아키텍처-설계#1-마스터-키-아키텍처)
   - [프론트엔드 컴포넌트 아키텍처](아키텍처-설계#2-프론트엔드-컴포넌트-아키텍처)
